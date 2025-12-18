@@ -1,0 +1,35 @@
+.container {
+  width: 100%;
+  max-width: 1170px;
+  margin-inline: auto;
+}
+
+header {
+  display: flex;
+  justify-content: space-evenly;
+  padding-block: 20px;
+}
+
+#search-bar {
+  border: 1px solid gray;
+  padding: 12px 10px;
+  width: 400px;
+  border-radius: 20px;
+  font-size: 18px;
+  outline: none;
+}
+
+#search-bar:focus,
+#search-bar:hover {
+  border: 2px solid rgb(47, 47, 47);
+}
+
+#logo,
+#user-pfp {
+  width: 60px;
+  cursor: pointer;
+}
+
+#user-pfp {
+  border-radius: 50%;
+}
