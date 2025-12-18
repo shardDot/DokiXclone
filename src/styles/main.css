@@ -1,12 +1,13 @@
-.tweets {
+.posts {
   display: flex;
   flex-direction: column;
-  margin-top: 10px;
 }
 
-.tweet {
+.post {
   display: flex;
   gap: 14px;
+  border-bottom: 1px solid gray;
+  padding: 16px;
 }
 
 #handler-pfp {
@@ -15,21 +16,21 @@
   border-radius: 50%;
 }
 
-.tweet-info {
-  font-size: 20px;
+.post-info {
 }
 
 .top-info {
   display: flex;
   font-size: 16px;
+  margin-bottom: 5px;
 }
 
 #handler {
   font-weight: 800;
 }
 
-#tweet-text {
-  max-width: 400px;
+#post-text {
+  max-width: 500px;
 }
 
 .interact-section {
@@ -42,7 +43,17 @@
 .fa-heart,
 .fa-retweet {
   color: rgb(53, 53, 53);
+  cursor: pointer;
 }
 
-.tweet-details {
+.liked {
+  color: #f01a7f;
+}
+
+.retweeted {
+  color: #03b47b;
+}
+
+#timeAgo {
+  color: #6e7379;
 }
