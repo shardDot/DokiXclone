@@ -5,6 +5,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>DokiMedia</title>
     <link rel="stylesheet" href="src/styles/index.css" />
+
+    <!-- Inter Font Family -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
   </head>
   <body>
     <header class="container">
@@ -19,7 +36,7 @@
       <img id="user-pfp" src="src/images/avatar/natsuki-natalina.jpeg" alt="" />
     </header>
     <main>
-      <div class="feed">
+      <div class="feed container">
         <h1>Melhores da semana</h1>
         <section class="tweets">
           <div class="tweet">
@@ -29,9 +46,32 @@
               alt=""
             />
 
-            <div class="comment">
-              <p id="top-info">@NatsukiPreta <span id=""></span></p>
-              <p id="text">Soh eu que odeio comer bosta? moh gosto ruim kk</p>
+            <div class="tweet-info">
+              <div class="top-info">
+                <p>
+                  <strong>@NatsukiPreta</strong> ·
+                  <span id="timeAgo">2 hours ago</span>
+                </p>
+              </div>
+              <p id="tweet-text">
+                Soh eu que odeio comer bosta? moh gosto ruim kk
+              </p>
+
+              <div class="interact-section">
+                <span class="tweet-details">
+                  <i class="fa-sharp fa-regular fa-comment"></i>
+                  23
+                </span>
+
+                <span class="tweet-details">
+                  <i class="fa-sharp fa-solid fa-heart"></i> 22
+                </span>
+
+                <span class="tweet-details">
+                  <i class="fa-sharp fa-solid fa-retweet"></i>
+                  23
+                </span>
+              </div>
             </div>
           </div>
         </section>
